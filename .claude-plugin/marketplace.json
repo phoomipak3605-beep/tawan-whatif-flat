@@ -1,7 +1,12 @@
 {
-  "name": "aprochanel",
-  "owner": { "name": "APROChanel", "url": "https://github.com/APROChanel" },
-  "metadata": { "description": "Animation skills for Claude Code by APROChanel." },
+  "name": "tawan-whatif-flat",
+  "owner": {
+    "name": "Tawan",
+    "url": "https://github.com/phoomipak3605-beep"
+  },
+  "metadata": {
+    "description": "Animation skills for Claude Code, customized by Tawan."
+  },
   "plugins": [
     {
       "name": "whatif",
